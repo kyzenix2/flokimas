@@ -12,8 +12,8 @@ window.FLOKIMAS_CONFIG = {
   CHAIN: "Ethereum",
   CHAIN_ID: 1,
 
-  CA: "TBA",
-  X_URL: "",
+  CA: "0x64f44194251a92e8649899e0567ad95bf9e3edf4",
+  X_URL: "https://x.com/flokimasX",
   TG_URL: "",
 
   // Ethereum links
